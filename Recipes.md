@@ -4,7 +4,7 @@ Level 5
 
 Level 7
 
-![](https://lh5.googleusercontent.com/BPYm68JK-rph7z2ddcbrTUs5nJySsJrdnIaPF9_N15H727NJgql4Cn8bTpsn791fYWWzvw-yBXLkOPDOYpfg7D0)
+https://lh5.googleusercontent.com/BPYm68JK-rph7z2ddcbrTUs5nJySsJrdnIaPF9_N15H727NJgql4Cn8bTpsn791fYWWzvw-yBXLkOPDOYpfg7D0
 
 Level 10
 
