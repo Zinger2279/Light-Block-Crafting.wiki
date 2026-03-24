@@ -2,6 +2,7 @@
 In order to get the light blocks inside of your game you must use the following crafting
 recipies.
 ## Crafting Recipies
+> Note: Certain versions of Minecraft Bedrock will not show custom recipes in the recipe book. Please check the pictures below.
 ### Level 5
 
 ![media](https://github.com/user-attachments/assets/deb50c8b-7286-4e41-b0fe-5153c34177c0)
