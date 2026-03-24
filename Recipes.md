@@ -17,5 +17,3 @@ recipies.
 
 ### Level 15
 ![media (3)](https://github.com/user-attachments/assets/6423b412-2e13-41f4-94cc-ce562dc86597)
-## Questions?
-If you have any questions or comments you can reach out to me via email: zinger2279@gmail.com
