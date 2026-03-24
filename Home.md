@@ -3,5 +3,8 @@ Download the pack today from the main page under the releases section.
 
 ## Wiki Links:
 * [Recipes](Recipes)
-* Commands
-* Textures/Appearance
+* [Commands](Commands)
+* [Textures/Appearance](Appearance)
+
+## External Information:
+* [Minecraft Wiki Link](www.minecraft.wiki)
