@@ -7,4 +7,4 @@ Download the pack today from the main page under the releases section.
 * [Textures/Appearance](Appearance)
 
 ## External Information:
-* [Minecraft Wiki Link](www.minecraft.wiki)
+* [Minecraft Wiki Link](https://minecraft.wiki/w/Light_(block))
