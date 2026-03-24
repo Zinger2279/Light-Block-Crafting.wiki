@@ -2,6 +2,6 @@
 Download the pack today from the main page under the releases section.
 
 ## Wiki Links:
-* [Recipes](/Recipes)
+* [Recipes](Recipes)
 * Commands
 * Textures/Appearance
